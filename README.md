@@ -1,5 +1,7 @@
 # Curling number search over {2,3}: rotten strings, Ω(n) for n ≥ 49, and a Lean-verified search
 
+[![DOI](https://zenodo.org/badge/github/1475495635.svg)](https://doi.org/10.5281/zenodo.24626343)
+
 Code, data and a Lean 4 formalization accompanying new computations on the *Curling Number Conjecture*
 (Gijswijt; Chaffin, Linderman, Sloane, Wilks, "On Curling Numbers of Integer Sequences", J. Integer Seq. 16 (2013)).
 
