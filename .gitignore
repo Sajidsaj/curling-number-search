@@ -1,0 +1,46 @@
+# Compiled binaries (compile from cpp/ yourself)
+bin/
+build/
+b/
+*.o
+*.out
+*.exe
+tdist
+rotten
+rotten_chunk
+rotten_print
+rotten_dang_hist
+rot_each
+collapse3
+collapse_count
+count_chunk
+fwd
+case1b3
+structure_random_test
+bf_independent_bruteforce
+
+# Lean 4 / Lake build output
+.lake/
+lake-packages/
+build/
+*.olean
+*.ilean
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Working output and scratch files
+*.log
+*.tmp
+chunks/
+out/
+tmp/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
